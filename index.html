@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Inmobiliaria Ríos</title>
+  </head>
+  <body>
+    <header class="header">
+      <img src=".\Assets\Logo.jpeg" class="logo" />
+      <h1 class="head">Inmobiliaria Ríos</h1>
+      <p class="head">
+        <strong>Somos una inmobiliaria de Salta-Argentina</strong>
+      </p>
+
+      <nav>
+        <a href="#Sobre_Mi" id="Sobre_Mi">Sobre Mi</a>
+        <a href="#Alquileres" id="Alquileres">Alquileres</a>
+        <a href="#Contacto" id="Contacto">Contacto</a>
+      </nav>
+    </header>
+    <main>
+      <section class="Sobre_Empresa">
+        <h2>Sobre Esta Empresa</h2>
+        <p class="Desc">
+          Somos una inmobiliaria dedicada a brindar soluciones confiables y
+          transparentes en la compra, venta y alquiler de propiedades.
+          Acompañamos a cada cliente con atención personalizada, asesoramiento
+          profesional y compromiso en cada etapa del proceso. Nuestro objetivo
+          es ayudarte a encontrar el lugar ideal, ya sea para vivir, invertir o
+          desarrollar tus proyectos.
+        </p>
+      </section>
+      <section id="Alquileres">
+        <div>
+          <h2>Alquileres</h2>
+          <p>
+            En esta seccion estaria todo lo Relacionado respecto a Alquileres
+            que ofrece nuestra empresa
+          </p>
+          <img src=".\Assets\Alquiler.jpeg" width="500px" class="Ventas" />
+          <p class="Casas">
+            Se Alquila Casita en Vía Aurelia,terreno de 324m2 Monoambiente de
+            60m2,baño,cocina lavadero,patio amplio se alquila semi amoblada Con
+            pileta.
+          </p>
+        </div>
+      </section>
+      <section id="Contacto">
+        <h2>Contacto</h2>
+        <p>
+          En este medio pueden ubicar mi medio de contacto haciendo click en el
+          siguiente enlace. <a href="https://wa.me/3874423646">Numero</a>
+        </p>
+        <form action="#" method="POST" class="contact-form">
+          <div class="form-group">
+            <label for="nombre">Nombre completo</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Nombre Completo"
+              required
+              minlength="3"
+              maxlength="50"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Correo para contactarme"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="telefono">Teléfono</label>
+
+            <input
+              type="tel"
+              id="telefono"
+              name="telefono"
+              placeholder="123456789"
+              pattern="[0-9]{10}"
+            />
+          </div>
+          <div class="form-group">
+            <label for="Empresa">Empresa</label>
+
+            <textarea
+              id="Empresa"
+              name="Empresa"
+              rows="5"
+              placeholder="Nombre de tu empresa o compañia"
+              required
+              minlength="3"
+              maxlength="40"
+            ></textarea>
+          </div>
+        </form>
+      </section>
+      <h2>Hasta luego!</h2>
+    </main>
+  </body>
+  <footer>
+    Copyright, 2026 Imobiliaria Rios. Todos los derechos reservados.
+  </footer>
+</html>
